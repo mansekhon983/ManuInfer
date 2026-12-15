@@ -1,5 +1,8 @@
 # ManuInfer
 
+## Disclaimer: 
+I wrote the code myself: the kernels, the engine and the server. I used AI to write the README and the docs and to write tests.
+
 How fast can a small language model answer on a 2018 gaming GPU?
 
 ManuInfer is a small inference engine for language models, like a tiny vLLM, with its own CUDA kernels. It runs GPT-2, Qwen2.5 and TinyLlama, serves many requests at once, and has an OpenAI style API. On an RTX 2070 it serves 2.42 to 8.98 times more tokens per second than Hugging Face transformers, and in fp32 it gives exactly the same tokens.
@@ -99,10 +102,6 @@ Models download from Hugging Face the first time they are used.
 ## Limits
 
 It runs on one GPU, so there is no tensor parallelism. Turing has no FP8 or FP4, and mixture of experts models do not fit in 8 GB. There is no LoRA, beam search or JSON constrained output. Speculative decoding only guesses from n-grams and only for greedy requests.
-
-## How it was made
-
-I wrote the code myself: the kernels, the engine and the server. I used AI to write the README and the docs and to help test it, which is why the write-up looks this polished.
 
 ## License
 
