@@ -1,7 +1,8 @@
-# ManuInfer
-
 ## Disclaimer: 
+
 I wrote the code myself: the kernels, the engine and the server. I used AI to write the README and the docs and to write tests.
+
+# ManuInfer
 
 How fast can a small language model answer on a 2018 gaming GPU?
 
