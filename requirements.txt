@@ -1,0 +1,11 @@
+# For pip users (pixi users: `pixi install` uses pixi.toml / pixi.lock instead).
+# Install PyTorch with CUDA first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu130
+torch>=2.4
+transformers>=5.0
+safetensors
+ninja
+numpy
+pytest
+fastapi
+uvicorn

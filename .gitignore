@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+*.so
+*.pyd
+*.ncu-rep
+*.nsys-rep
+*.sqlite
+.pytest_cache/
+.venv/
+venv/
+
+# pixi environment
+.pixi/
+.ruff_cache/
+.env
